@@ -480,3 +480,11 @@ body {
     grid-template-columns: 1fr;
   }
 }
+body{flex-wrap:wrap}
+footer{margin-left:220px;width:calc(100% - 220px)}
+.squad-parallelogram{max-width:1180px}
+.char-card{height:520px}
+.char-label{padding:24px 6px 12px}
+.char-name{font-size:14px;white-space:nowrap}
+.char-role{font-size:9px;white-space:nowrap}
+@media(max-width:900px){footer{margin-left:0;width:100%}.char-card{height:380px}}
