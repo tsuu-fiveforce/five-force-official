@@ -345,3 +345,6 @@ body {
 footer{margin-left:220px;width:calc(100% - 220px)}
 .char-detail-grid{grid-template-columns:420px 1fr}
 @media(max-width:900px){footer{margin-left:0;width:100%}.char-detail-grid{grid-template-columns:1fr}}
+
+/* 画像保存の抑止 */
+img { -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; -webkit-user-drag: none; }

@@ -488,3 +488,6 @@ footer{margin-left:220px;width:calc(100% - 220px)}
 .char-name{font-size:14px;white-space:nowrap}
 .char-role{font-size:9px;white-space:nowrap}
 @media(max-width:900px){footer{margin-left:0;width:100%}.char-card{height:380px}}
+
+/* 画像保存の抑止 */
+img { -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; -webkit-user-drag: none; }
