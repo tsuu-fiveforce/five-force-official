@@ -516,3 +516,12 @@ img { -webkit-touch-callout: none; -webkit-user-select: none; user-select: none;
 @media (prefers-reduced-motion: reduce) {
   .char-card { opacity: 1; animation: none; }
 }
+
+/* スマホ版スライドイン（スキューなし） */
+@media (max-width: 860px) {
+  @keyframes char-slide-in-mobile {
+    from { opacity: 0; transform: translateX(-40px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+  .char-card { animation-name: char-slide-in-mobile; }
+}
